@@ -1,16 +1,75 @@
-# React + Vite
+# NEON ORBIT - Circle Algorithm
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive computer graphics project that demonstrates circle rasterization using the **Midpoint Circle Algorithm**.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+NEON ORBIT is an educational visualization application designed to demonstrate how a mathematical circle is converted into pixels on a raster display.
 
-## React Compiler
+The project uses an interactive interface with real-time animation, pixel inspection, and mathematical explanations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- **Neon Orbit:** Animated circle visualization.
+- **Circle Construction:** Step-by-step circle rasterization.
+- **Midpoint Circle Algorithm:** Integer-based circle drawing without sine or cosine.
+- **Eight-Way Symmetry:** Generates eight symmetrical points from one calculated coordinate.
+- **Pixel Inspector:** Magnifies individual raster pixels.
+- **Interactive Controls:** Radius, animation speed, pause, and reset.
+- **Mathematical Breakdown:** Decision parameters and algorithm calculations.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Algorithm
+
+The project implements the Midpoint Circle Algorithm.
+
+Initial decision parameter:
+
+\[
+p_0 = 1-r
+\]
+
+The algorithm calculates one octant and reflects the coordinates into the other seven octants using eight-way symmetry.
+
+No trigonometric functions (sin and cos) are used to generate circle coordinates.
+
+## Technologies
+
+- React
+- JavaScript
+- HTML5 Canvas
+- CSS
+- Vite
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/USERNAME/neon-orbit-circle-algorithm.git
+```
+
+Enter the project directory:
+
+```bash
+cd neon-orbit-circle-algorithm
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## Project Purpose
+
+This project was developed as an implementation assignment for Computer Graphics, focusing on circle drawing algorithms, rasterization, and animation.
+
+---
+
+**NEON ORBIT — NO SIN. NO COS. JUST ALGORITHMS.**
